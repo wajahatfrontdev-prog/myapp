@@ -322,12 +322,13 @@ class DoctorDetailScreen extends StatelessWidget {
                 // Book Appointment Button
                 Expanded(
                   child: ElevatedButton(
-                    onPressed: () {
-                      Navigator.of(context).push(
+                    onPressed: () async {
+                      final result = await Navigator.of(context).push(
                         MaterialPageRoute(
                           builder: (ctx) => BookAppointmentScreen(doctor: doctor),
                         ),
                       );
+
                     },
                     style: ElevatedButton.styleFrom(
                       backgroundColor: AppColors.primaryColor,
@@ -924,15 +925,16 @@ class DoctorDetailScreen extends StatelessWidget {
                       ),
                     ],
                   ),
-                  child: Material(
+                    child: Material(
                     color: Colors.transparent,
                     child: InkWell(
-                      onTap: () {
-                        Navigator.of(context).push(
+                      onTap: () async {
+                        final result = await Navigator.of(context).push(
                           MaterialPageRoute(
                             builder: (ctx) => BookAppointmentScreen(doctor: doctor),
                           ),
                         );
+
                       },
                       borderRadius: BorderRadius.circular(16),
                       child: Container(
