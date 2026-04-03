@@ -110,8 +110,7 @@ class _Phase4SecurityHardeningScreenState extends State<Phase4SecurityHardeningS
                       contentPadding: EdgeInsets.zero,
                       leading: const Icon(Icons.security_rounded, color: AppColors.primary500),
                       title: Text(event['title']?.toString() ?? '-'),
-                      subtitle: Text('${event['details'] ?? ''}
-${event['createdAt']?.toString().split('T').first ?? '-'}'),
+                      subtitle: Text('${event["details"] ?? ""}\n${event["createdAt"]?.toString().split("T").first ?? "-"}'),
                       isThreeLine: true,
                     );
                   }),
